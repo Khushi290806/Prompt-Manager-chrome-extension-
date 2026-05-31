@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Manager",
+  "version": "1.0",
+  "description": "Save and manage AI prompts easily.",
+
+  "permissions": ["storage"],
+
+  "action": {
+    "default_popup": "index.html"
+  }
+}
