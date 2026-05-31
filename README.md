@@ -1,16 +1,29 @@
-# React + Vite
+# Prompt Manager Extension
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Prompt Manager is a Chrome extension popup for saving, viewing, copying, and deleting AI prompts.
 
-Currently, two official plugins are available:
+## Features
+- Chrome Extension Manifest V3 setup.
+- Popup UI built with React and Tailwind CSS.
+- Save prompts with title and content.
+- Store prompts in `chrome.storage.local`.
+- Display saved prompts in a scrollable popup.
+- Copy prompt content to clipboard.
+- Delete saved prompts.
+- Compact extension-friendly layout.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+React, Vite, Tailwind CSS, Chrome Extension APIs
 
-## React Compiler
+## How to Run
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Install dependencies:
+   npm install
+2. Build the extension:
+  npm run build
+3. Open Chrome and go to:
+   chrome://extensions
+4. Enable Developer mode.
+5. Click Load unpacked.
+6. Select the generated dist folder.
+7. Pin the extension and open it from the Chrome toolbar.
